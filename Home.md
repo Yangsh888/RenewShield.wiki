@@ -8,6 +8,6 @@ TypeRenew 官方完整文档已迁移至 DeepWiki，随主仓库每周自动同�
 
 The full official documentation for TypeRenew is now hosted on DeepWiki, with automatic weekly syncs to reflect the latest repository changes.
 
-👉 ** Official documentation:** https://deepwiki.com/Yangsh888/RenewShield
+👉 **Official documentation:** https://deepwiki.com/Yangsh888/RenewShield
 
 It covers project architecture, installation, Typecho migration, feature configuration, development guidelines and FAQs.
